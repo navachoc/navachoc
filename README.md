@@ -9,5 +9,3 @@
 Computational biologist working on cancer. I use data to understand how tumour
 cells respond to treatment, and I build analyses that someone else can rerun:
 configured, ordered, and with the real data kept out of the repository.
-
-<sub>no replicates, no p-values · batch correction by sample, never by condition · real data never in the repository</sub>
